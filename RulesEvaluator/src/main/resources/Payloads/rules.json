@@ -1,0 +1,40 @@
+{
+  "__comment": "This JSON defines the rules for the rule engine",
+  
+  "rules": {
+    "nodeType": "group",
+    "condition": "and",
+    "rules": [
+      {
+        "nodeType": "rule",
+        "field": "amount",
+        "operator": "less",
+        "value": 1000
+      },
+      {
+        "nodeType": "group",
+        "condition": "or",
+        "rules": [
+          {
+            "nodeType": "rule",
+            "field": "category",
+            "operator": "equal",
+            "value": "fashion"
+          },
+          {
+            "nodeType": "rule",
+            "field": "amount",
+            "operator": "equal",
+            "value": 500
+          },
+          {
+            "nodeType": "rule",
+            "field": "type",
+            "operator": "equal",
+            "value": "debit"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "__comment": "This JSON contains the list of transactions to be evaluated against the saved rules",
+  "transactions": [
+    { "id": 1, "amount": 2500, "type": "credit", "category": "electronics" },
+    { "id": 2, "amount": 120, "type": "debit", "category": "grocery" },
+    { "id": 3, "amount": 800, "type": "credit", "category": "fashion" },
+    { "id": 4, "amount": 500, "type": "debit", "category": "fashion" }
+  ]
+}
